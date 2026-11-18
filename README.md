@@ -36,7 +36,7 @@ Other useful keys include the Esc key, which is used to pause levels (will add l
 In the worldmap, the arrow keys are used to navigate and Enter to enter the current level.
 
 ## Development status
-v0.1.0 Beta 1 has released with around 13 levels. Development is going along well on Milestone 1.
+v0.1.0 Beta 1 has released with around 13 levels. Currently, development is paused but will resume soon.
 
 ## The End
 Thanks for trying out MileTux.
