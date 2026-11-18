@@ -1,5 +1,5 @@
 # MileTux - https://miletux-game.github.io/
-Last update: November 2, 2026
+Last update: November 18, 2026
 
 ## Description
 MileTux is a jump'n'run game meant to recreate old SuperTux's feel, using the old SuperTux assets and levels.
