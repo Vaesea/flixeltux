@@ -1,5 +1,5 @@
 # MileTux - https://miletux-game.github.io/
-Last update: November 18, 2026
+Last update: November 24, 2026
 
 ## Description
 MileTux is a jump'n'run game meant to recreate old SuperTux's feel, using the old SuperTux assets and levels.
@@ -36,7 +36,7 @@ Other useful keys include the Esc key, which is used to pause levels (will add l
 In the worldmap, the arrow keys are used to navigate and Enter to enter the current level.
 
 ## Development status
-v0.1.0 Beta 1 has released with around 13 levels. Currently, development is paused but will resume soon.
+MileTux is currently being overhauled with a new version being made that's based on SuperTux Milestone 2. The new version is named MileTux Rebuilt.
 
 ## The End
 Thanks for trying out MileTux.
